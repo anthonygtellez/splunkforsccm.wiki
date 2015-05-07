@@ -1,8 +1,8 @@
-To deploy on SCCM you will need to download 3 objects and package them in a folder. 
-Alternatively you can download the packages I've provided:
-	• A .bat file which has the install instructions for the package
-	• The folder org_all_deploymentclient with all of the configurations set in deploymentclient.conf
-	• A copy of the msi installer for x64/x86 systems
+## To deploy on SCCM you will need to download 3 objects and package them in a folder. <br/>
+Alternatively you can download the packages I've provided:<br/>
+	• A .bat file which has the install instructions for the package<br/>
+	• The folder org_all_deploymentclient with all of the configurations set in deploymentclient.conf<br/>
+	• A copy of the msi installer for x64/x86 systems<br/>
 
 ## Preparing the packages
 ### Manual Creation:
