@@ -1,5 +1,6 @@
 **To deploy on SCCM you will need to download the repo and and update org_all_deploymentclient in each x86 & x64 folder.** <br/>
-**Alternatively you create your own package using the template I've created you will need:**<br/>
+Alternatively you create your own package using the template I've created.<br/>
+**You will need:**<br/>
 	• A .bat file which has the install instructions for the package<br/>
 	• The folder org_all_deploymentclient with all of the configurations set in deploymentclient.conf<br/>
 	• A copy of the splunk uf msi installer for x64/x86 systems<br/>
