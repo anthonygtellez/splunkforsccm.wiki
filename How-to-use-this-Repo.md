@@ -5,7 +5,7 @@ Alternatively you can download the packages I've provided:
 	• A copy of the msi installer for x64/x86 systems
 
 ## Preparing the packages
-### Manual method:
+### Manual Creation:
 You need to set the name in the .bat file for the version of the .msi installer you have chose to install. <br/>
 `msiexec.exe /i "splunkforwarder-6.2.2-255606-x64-release.msi"`<br/><br/>
 Update deploymentclient.conf with the correct target URI of your deployment server<br/>
