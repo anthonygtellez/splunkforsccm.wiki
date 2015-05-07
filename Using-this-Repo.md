@@ -17,14 +17,14 @@
 `targetUri = deploymentserver.splunk.mycompany.com:8089`<br/>
 4. You need to put the .msi installer and .bat file in the root directory of the package folder<br/><br/>
 `├── splunkforwarder_6.2.2-x64`<br/>
-`│   ├── install_splunk.bat`<br/>
-`│   ├── org_all_deploymentclient`<br/>
-`│   │   ├── local`<br/>
-`│   │   │   ├── app.conf`<br/>
-`│   │   │   └── deploymentclient.conf`<br/>
-`│   │   └── metadata`<br/>
-`│   │       └── local.meta`<br/>
-`│   └── splunkforwarder-6.2.2-255606-x64-release.msi`<br/>
+`    ├── install_splunk.bat`<br/>
+`    ├── org_all_deploymentclient`<br/>
+`    │   ├── local`<br/>
+`    │   │   ├── app.conf`<br/>
+`    │   │   └── deploymentclient.conf`<br/>
+`    │   └── metadata`<br/>
+`    │       └── local.meta`<br/>
+`    └── splunkforwarder-6.2.2-255606-x64-release.msi`<br/>
 
 
 ### Use Repo Packages:
