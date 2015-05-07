@@ -35,3 +35,5 @@
 `targetUri = deploymentserver.splunk.mycompany.com:8089`<br/><br/>
 2. Update the output name of the org_all_deploymentclient folder to your organizaton's name in the .bat file<br/>
 `xcopy org_all_deploymentclient "%ProgramFiles%\SplunkUniversalForwarder\etc\apps\organizationname_all_deploymentclient"`
+
+###Next step: Install VIA SCCM
