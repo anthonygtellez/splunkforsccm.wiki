@@ -1,4 +1,4 @@
-**To deploy on SCCM you will need to download this repo and and update the packages in the each folder.** <br/>
+**To deploy on SCCM you will need to download the repo and and update org_all_deploymentclient in each x86 & x64 folder.** <br/>
 **Alternatively you create your own package using the template I've created you will need:**<br/>
 	• A .bat file which has the install instructions for the package<br/>
 	• The folder org_all_deploymentclient with all of the configurations set in deploymentclient.conf<br/>
